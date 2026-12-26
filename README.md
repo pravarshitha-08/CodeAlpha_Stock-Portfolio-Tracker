@@ -16,14 +16,6 @@ Built as **Task 2** of the CodeAlpha Python Programming Internship.
 
 Python 3.6 or later. No external libraries.
 
-## How to Run
-
-```bash
-git clone https://github.com/<your-username>/CodeAlpha_StockPortfolioTracker.git
-cd CodeAlpha_StockPortfolioTracker
-python portfolio_tracker.py
-```
-
 ## Available Stocks
 
 | Symbol | Price (USD) |
@@ -54,7 +46,3 @@ Total Investment (USD)           2,800
 ## Concepts Used
 
 Dictionaries, input/output, arithmetic, exception handling, file handling (`csv`)
-
-## Author
-
-**Your Name**, Python Programming Intern at CodeAlpha
